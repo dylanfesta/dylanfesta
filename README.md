@@ -6,6 +6,8 @@
 
 [My CV !](https://github.com/dylanfesta/dylanfesta/raw/main/static/FestaD_cv.pdf)
 
+[![Personal website — dylanfesta.com](https://img.shields.io/badge/dylanfesta.com-B8860B?style=for-the-badge)](https://dylanfesta.com)
+
 ## Connect with me
 
 | Mastodon | ORCID | LinkedIn |
